@@ -533,7 +533,7 @@ function drawHUD() {
   textSize(14);
   textAlign(LEFT);
   textFont("monospace");
-  text("Coins: " + coinsCollected + " / " + coins.length, 10, 20);
+  text("Mushrooms: " + coinsCollected + " / " + coins.length, 10, 20);
 
   // Show exit hint once all coins are collected
   if (coinsCollected === coins.length) {
