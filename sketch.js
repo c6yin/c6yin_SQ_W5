@@ -457,7 +457,6 @@ function animateSprite() {
       player.currentFrame = (player.currentFrame + 1) % SPRITE.numFrames;
     }
   } else {
-    // Reset to standing frame when not moving
     player.currentFrame = 0;
     player.frameTimer = 0;
   }

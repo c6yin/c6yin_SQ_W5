@@ -14,7 +14,7 @@ Collect all 3 mushrooms, then reach the green exit pipe to win.
 - **Windows:** Press `F12` or `Ctrl + Shift + J`, then click the **Console** tab
 - **Mac:** Press `Cmd + Option + J`
 
-The console will show any errors in your sketch.
+The console will show any errors in your sketch
 
 ## Assets
 
